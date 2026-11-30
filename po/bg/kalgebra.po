@@ -4,13 +4,13 @@
 # Svetoslav Alexandrov AKA Zvezdichko <saturn@gbg.bg>, 2008.
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2008.
 # Yasen Pramatarov <yasen@lindeas.com>, 2009, 2012.
-# SPDX-FileCopyrightText: 2024 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2024, 2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kalgebra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-11-09 20:04+0100\n"
+"PO-Revision-Date: 2026-11-29 12:13+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: consolehtml.cpp:167
 #, kde-format
@@ -156,7 +156,7 @@ msgstr "Скорошни скриптове"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Save Script..."
-msgstr "&Запис на скрипт..."
+msgstr "&Запазване на скрипт..."
 
 #: kalgebra.cpp:209
 #, kde-format
