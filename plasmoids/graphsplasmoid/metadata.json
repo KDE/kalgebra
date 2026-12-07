@@ -40,6 +40,7 @@
                 "Name[sv]": "Aleix Pol Gonzalez",
                 "Name[tr]": "Aleix Pol Gonzalez",
                 "Name[uk]": "Aleix Pol Gonzalez",
+                "Name[uz]": "Aleix Pol Gonzalez",
                 "Name[zh_TW]": "Aleix Pol Gonzalez"
             }
         ],
@@ -80,6 +81,7 @@
         "Description[sv]": "Rita riktigt konstiga diagram på skrivbordet.",
         "Description[tr]": "Masaüstüne en tuhaf çizimleri koyun!",
         "Description[uk]": "Розташуйте на вашій стільниці найвигадливіше креслення!",
+        "Description[uz]": "Iş stolingizga eng ğaroyib grafiklarni joylaştiring!",
         "Description[zh_TW]": "把您所想得到的詭異繪圖放在桌面上吧！",
         "EnabledByDefault": true,
         "Icon": "kalgebra",
@@ -133,6 +135,7 @@
         "Name[tr]": "2B Çizimler",
         "Name[ug]": "2D يەنى ئىككى ئۆلچەملىك سىزمىچىلىق",
         "Name[uk]": "Плоскі графіки",
+        "Name[uz]": "2D grafiklar",
         "Name[zh_CN]": "二维绘图",
         "Name[zh_TW]": "2D 繪圖",
         "Version": "1.0",
