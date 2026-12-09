@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2026-04-03 22:02+0200\n"
-"Last-Translator: Libor Filípek <filipek.libor@protonmail.com>\n"
+"PO-Revision-Date: 2026-12-08 23:41+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: \n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: content/ui/Console.qml:19 content/ui/main.qml:50
 #, kde-format
@@ -72,7 +72,7 @@ msgstr "Spočítat"
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Log"
-msgstr "Vyprázdnit záznam"
+msgstr "Vymazat záznam"
 
 #: content/ui/Console.qml:131
 #, kde-format
@@ -93,7 +93,7 @@ msgstr "Kopírovat \"%1\""
 #, kde-format
 msgctxt "@info"
 msgid "Empty console history"
-msgstr "Vyprázdnit historii konzole"
+msgstr "Vymazat historii konzole"
 
 #: content/ui/controls/AddPlotDialog.qml:56
 #, kde-format
