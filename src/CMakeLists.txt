@@ -23,7 +23,7 @@ target_sources(kalgebra PRIVATE
 file(GLOB ICONS_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/../icons/*-apps-kalgebra.png")
 ecm_add_app_icon(kalgebra ICONS ${ICONS_SRCS})
 
-target_link_libraries(kalgebra Qt::Widgets Qt::PrintSupport Qt::WebEngineWidgets KF6::I18n
+target_link_libraries(kalgebra Qt::Widgets Qt::WebEngineWidgets KF6::I18n
                                KF6::CoreAddons KF6::WidgetsAddons KF6::ConfigWidgets
                                KF6::XmlGui # HelpMenu
                                KF6::KIOCore
