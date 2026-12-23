@@ -8,13 +8,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2010, 2011.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kalgebra\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2025-01-28 18:29+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -123,7 +124,7 @@ msgstr "2D grafiks"
 #: kalgebra.cpp:114
 #, kde-format
 msgid "Plot 3D"
-msgstr "3D graiks"
+msgstr "3D grafiks"
 
 #: kalgebra.cpp:144
 #, kde-format
@@ -246,7 +247,7 @@ msgstr "Zema"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Normal"
-msgstr "Normāla"
+msgstr "Parasta"
 
 #: kalgebra.cpp:299
 #, kde-format
@@ -278,12 +279,12 @@ msgstr "&Atiestatīt skatu"
 #: kalgebra.cpp:349
 #, kde-format
 msgid "Dots"
-msgstr "Punktu"
+msgstr "Punkti"
 
 #: kalgebra.cpp:350
 #, kde-format
 msgid "Lines"
-msgstr "Līniju"
+msgstr "Līnijas"
 
 #: kalgebra.cpp:351
 #, kde-format
@@ -333,7 +334,7 @@ msgstr ", "
 #: kalgebra.cpp:595
 #, kde-format
 msgid "Errors: %1"
-msgstr "Kļūda: %1"
+msgstr "Kļūdas: %1"
 
 #: kalgebra.cpp:634
 #, kde-format
@@ -369,7 +370,7 @@ msgstr "Portatīvs kalkulators"
 #: main.cpp:35
 #, kde-format
 msgid "(C) 2006-2016 Aleix Pol i Gonzalez"
-msgstr "(C) 2006—2016 Aleix Pol i Gonzalez"
+msgstr "(C) 2006–2016 Aleix Pol i Gonzalez"
 
 #: main.cpp:36
 #, kde-format
@@ -441,7 +442,7 @@ msgstr "Augstums:"
 #: viewportwidget.cpp:51
 #, kde-format
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #~ msgid "C&onsole"
 #~ msgstr "K&onsole"
