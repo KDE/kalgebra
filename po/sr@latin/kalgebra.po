@@ -1,0 +1,444 @@
+# Translation of kalgebra.po into Serbian.
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Slobodan Simic <slsimic@gmail.com>, 2007.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2016.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kalgebra\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:48+0000\n"
+"PO-Revision-Date: 2026-12-24 22:05+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@latin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.11.4\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#: consolehtml.cpp:167
+#, kde-format
+msgid " <a href='kalgebra:%1'>%2</a>"
+msgstr " <a href='kalgebra:%1'>%2</a>"
+
+#: consolehtml.cpp:172
+#, kde-format
+msgid "Options: %1"
+msgstr "Opcije: %1"
+
+#: consolehtml.cpp:222
+#, kde-format
+msgid "Paste \"%1\" to input"
+msgstr "Nalepi „%1“ u polje za unos"
+
+#: consolemodel.cpp:95
+#, kde-format
+msgid "Paste to Input"
+msgstr "Nalepi u polje za unos"
+
+#: consolemodel.cpp:99
+#, kde-format
+msgid "<ul class='error'>Error: <b>%1</b><li>%2</li></ul>"
+msgstr "<ul class='error'>Greška: <b>%1</b><li>%2</li></ul>"
+
+#: consolemodel.cpp:121
+#, kde-format
+msgid "Imported: %1"
+msgstr "Uvezeno: %1"
+
+#: consolemodel.cpp:123
+#, kde-format
+msgid "<ul class='error'>Error: Could not load %1. <br /> %2</ul>"
+msgstr "<ul class='error'>Greška: ne mogu da učitam %1. <br /> %2</ul>"
+
+#: dictionary.cpp:45
+#, kde-format
+msgid "Information"
+msgstr "Informacija"
+
+#: dictionary.cpp:68 dictionary.cpp:69 dictionary.cpp:70 dictionary.cpp:71
+#, kde-format
+msgid "<b>%1</b>"
+msgstr "<b>%1</b>"
+
+#: functionedit.cpp:51
+#, kde-format
+msgid "Add/Edit a function"
+msgstr "Dodaj/Uredi funkciju"
+
+#: functionedit.cpp:96
+#, kde-format
+msgid "Preview"
+msgstr "Pregled"
+
+#: functionedit.cpp:103
+#, kde-format
+msgid "From:"
+msgstr "Od:"
+
+#: functionedit.cpp:105
+#, kde-format
+msgid "To:"
+msgstr "Do:"
+
+#: functionedit.cpp:108
+#, kde-format
+msgid "Options"
+msgstr "Opcije"
+
+#: functionedit.cpp:113
+#, kde-format
+msgid "OK"
+msgstr "U redu"
+
+#: functionedit.cpp:115
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Ukloni"
+
+#: functionedit.cpp:243
+#, kde-format
+msgid "The options you specified are not correct"
+msgstr "Opcije koje ste zadali nisu ispravne"
+
+#: functionedit.cpp:248
+#, kde-format
+msgid "Downlimit cannot be greater than uplimit"
+msgstr "Donja granica ne može biti veća od gornje"
+
+#: kalgebra.cpp:83
+#, kde-format
+msgid "Plot 2D"
+msgstr "Nacrtaj u 2D"
+
+#: kalgebra.cpp:114
+#, kde-format
+msgid "Plot 3D"
+msgstr "Nacrtaj u 3D"
+
+#: kalgebra.cpp:144
+#, kde-format
+msgid "Session"
+msgstr "Sesija"
+
+#: kalgebra.cpp:163 kalgebra.cpp:265
+#, kde-format
+msgid "Variables"
+msgstr "Promenljive"
+
+#: kalgebra.cpp:182
+#, kde-format
+msgid "&Calculator"
+msgstr "&Kalkulator"
+
+#: kalgebra.cpp:194
+#, kde-format
+msgid "C&alculator"
+msgstr "K&alkulator"
+
+#: kalgebra.cpp:196
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Load Script..."
+msgstr "&Učitaj skriptu..."
+
+#: kalgebra.cpp:200
+#, kde-format
+msgid "Recent Scripts"
+msgstr "Nedavne skripte"
+
+#: kalgebra.cpp:205
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Save Script..."
+msgstr "&Sačuvaj skriptu..."
+
+#: kalgebra.cpp:209
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Export Log..."
+msgstr "&Izvezi dnevnik..."
+
+#: kalgebra.cpp:211
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "&Insert ans..."
+msgstr "U&metni ans..."
+
+#: kalgebra.cpp:212
+#, kde-format
+msgid "Execution Mode"
+msgstr "Režim izvršavanja"
+
+#: kalgebra.cpp:214
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Calculate"
+msgstr "Izračunaj"
+
+#: kalgebra.cpp:215
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Evaluate"
+msgstr "Pojednostavi"
+
+#: kalgebra.cpp:235
+#, kde-format
+msgid "Functions"
+msgstr "Funkcije"
+
+#: kalgebra.cpp:247
+#, kde-format
+msgid "List"
+msgstr "Lista"
+
+#: kalgebra.cpp:253 kalgebra.cpp:487
+#, kde-format
+msgid "&Add"
+msgstr "&Dodaj"
+
+#: kalgebra.cpp:269
+#, kde-format
+msgid "Viewport"
+msgstr "Pogled"
+
+#: kalgebra.cpp:273
+#, kde-format
+msgid "&2D Graph"
+msgstr "&2D grafikon"
+
+#: kalgebra.cpp:285
+#, kde-format
+msgid "2&D Graph"
+msgstr "2&D grafikon"
+
+#: kalgebra.cpp:287
+#, kde-format
+msgid "&Grid"
+msgstr "&Mreža"
+
+#: kalgebra.cpp:288
+#, kde-format
+msgid "&Keep Aspect Ratio"
+msgstr "&Čuvaj proporciju"
+
+#: kalgebra.cpp:296
+#, kde-format
+msgid "Resolution"
+msgstr "Rezolucija"
+
+#: kalgebra.cpp:297
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Poor"
+msgstr "Jadna"
+
+#: kalgebra.cpp:298
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Normal"
+msgstr "Normalna"
+
+#: kalgebra.cpp:299
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Fine"
+msgstr "Fina"
+
+#: kalgebra.cpp:300
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Very Fine"
+msgstr "Veoma fina"
+
+#: kalgebra.cpp:334
+#, kde-format
+msgid "&3D Graph"
+msgstr "&3D grafikon"
+
+#: kalgebra.cpp:342
+#, kde-format
+msgid "3D &Graph"
+msgstr "3D &grafikon"
+
+#: kalgebra.cpp:345
+#, kde-format
+msgid "&Reset View"
+msgstr "&Resetuj prikaz"
+
+#: kalgebra.cpp:349
+#, kde-format
+msgid "Dots"
+msgstr "Tačkice"
+
+#: kalgebra.cpp:350
+#, kde-format
+msgid "Lines"
+msgstr "Linije"
+
+#: kalgebra.cpp:351
+#, kde-format
+msgid "Solid"
+msgstr "Puno"
+
+#: kalgebra.cpp:368
+#, kde-format
+msgid "Operations"
+msgstr "Operacije"
+
+#: kalgebra.cpp:372
+#, kde-format
+msgid "&Dictionary"
+msgstr "&Rečnik"
+
+#: kalgebra.cpp:383
+#, kde-format
+msgid "Look for:"
+msgstr "Traži:"
+
+#: kalgebra.cpp:476
+#, kde-format
+msgid "&Editing"
+msgstr "Ur&eđivanje"
+
+#: kalgebra.cpp:533
+#, kde-format
+msgid "Choose a script"
+msgstr "Izaberite skriptu"
+
+#: kalgebra.cpp:533 kalgebra.cpp:549
+#, kde-format
+msgid "Script (*.kal)"
+msgstr "Skripta (*.kal)"
+
+#: kalgebra.cpp:560
+#, kde-format
+msgid "HTML File (*.html)"
+msgstr "HTML fajl (*.html)"
+
+#: kalgebra.cpp:595
+#, kde-format
+msgid ", "
+msgstr ", "
+
+#: kalgebra.cpp:595
+#, kde-format
+msgid "Errors: %1"
+msgstr "Greške: %1"
+
+#: kalgebra.cpp:634
+#, kde-format
+msgid "Select where to put the rendered plot"
+msgstr "Izaberite gde da se sačuva renderovani grafikon"
+
+#: kalgebra.cpp:634
+#, kde-format
+msgid "Image File (*.png);;SVG File (*.svg)"
+msgstr "Fajl slike (*.png);;SVG fajl (*.svg)"
+
+#: kalgebra.cpp:692
+#, kde-format
+msgctxt "@info:status"
+msgid "Ready"
+msgstr "Spreman"
+
+#: kalgebra.cpp:726
+#, kde-format
+msgid "Add variable"
+msgstr "Dodaj promenljivu"
+
+#: kalgebra.cpp:730
+#, kde-format
+msgid "Enter a name for the new variable"
+msgstr "Unesite ime nove promenljive"
+
+#: main.cpp:33
+#, kde-format
+msgid "A portable calculator"
+msgstr "Prenosni kalkulator"
+
+#: main.cpp:35
+#, kde-format
+msgid "(C) 2006-2016 Aleix Pol i Gonzalez"
+msgstr "© 2006–2016, Aleks Pol Gonzalez"
+
+#: main.cpp:36
+#, kde-format
+msgid "Aleix Pol i Gonzalez"
+msgstr "Aleks Pol Gonzalez"
+
+#: main.cpp:37
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Slobodan Simić,Časlav Ilić,Nemanja Hiršl"
+
+#: main.cpp:37
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "slsimic@gmail.com,caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: varedit.cpp:35
+#, kde-format
+msgid "Add/Edit a variable"
+msgstr "Dodaj/Uredi promenljivu"
+
+#: varedit.cpp:40
+#, kde-format
+msgid "Remove Variable"
+msgstr "Ukloni promenljivu"
+
+#: varedit.cpp:65
+#, kde-format
+msgid "Edit '%1' value"
+msgstr "Uredi vrednost „%1“"
+
+#: varedit.cpp:67
+#, kde-format
+msgid "not available"
+msgstr "nedostupno"
+
+#: varedit.cpp:100
+#, kde-format
+msgid "<b style='color:#090'>%1 := %2</b>"
+msgstr "<b style='color:#090'>%1 := %2</b>"
+
+#: varedit.cpp:103
+#, kde-format
+msgid "<b style='color:red'>WRONG</b>"
+msgstr "<b style='color:red'>POGREŠNO</b>"
+
+#: viewportwidget.cpp:46
+#, kde-format
+msgid "Left:"
+msgstr "Levo:"
+
+#: viewportwidget.cpp:47
+#, kde-format
+msgid "Top:"
+msgstr "Gore:"
+
+#: viewportwidget.cpp:48
+#, kde-format
+msgid "Width:"
+msgstr "Širina:"
+
+#: viewportwidget.cpp:49
+#, kde-format
+msgid "Height:"
+msgstr "Visina:"
+
+#: viewportwidget.cpp:51
+#, kde-format
+msgid "Apply"
+msgstr "Primeni"
