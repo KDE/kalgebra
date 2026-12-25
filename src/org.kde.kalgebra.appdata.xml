@@ -45,6 +45,10 @@
   <name xml:lang="sa">KAlgebra</name>
   <name xml:lang="sk">KAlgebra</name>
   <name xml:lang="sl">KAlgebra</name>
+  <name xml:lang="sr">KAlgebra</name>
+  <name xml:lang="sr-Latn">KAlgebra</name>
+  <name xml:lang="sr-ijekavian">KAlgebra</name>
+  <name xml:lang="sr-ijekavianlatin">KAlgebra</name>
   <name xml:lang="sv">Kalgebra</name>
   <name xml:lang="tr">K Cebir</name>
   <name xml:lang="uk">KAlgebra</name>
@@ -87,6 +91,10 @@
   <summary xml:lang="sa">आलेख गणक</summary>
   <summary xml:lang="sk">Grafická kalkulačka</summary>
   <summary xml:lang="sl">Računalo z grafi</summary>
+  <summary xml:lang="sr">Графички калкулатор</summary>
+  <summary xml:lang="sr-Latn">Grafički kalkulator</summary>
+  <summary xml:lang="sr-ijekavian">Графички калкулатор</summary>
+  <summary xml:lang="sr-ijekavianlatin">Grafički kalkulator</summary>
   <summary xml:lang="sv">Grafräknare</summary>
   <summary xml:lang="tr">Grafik Hesap Makinesi</summary>
   <summary xml:lang="ug">گىرافىكىلىق ھېسابلىغۇچ</summary>
@@ -128,6 +136,10 @@
     <p xml:lang="sa">KAlgebra इति एकः अनुप्रयोगः यः भवतः ग्राफिंग् गणकयंत्रस्य स्थाने स्थातुं शक्नोति । अस्मिन् संख्यात्मकं, तार्किकं, प्रतीकात्मकं, विश्लेषणं च विशेषताः सन्ति ये भवन्तं कन्सोल् इत्यत्र गणितीयव्यञ्जनानां गणनां कर्तुं शक्नुवन्ति तथा च परिणामान् 2D अथवा 3D इत्यत्र चित्रात्मकरूपेण प्लॉट् कर्तुं शक्नुवन्ति । KAlgebra गणितीयमार्कअप भाषायां (MathML) मूलभूतः अस्ति; तथापि KAlgebra इत्यस्य उपयोगाय MathML ज्ञातुं आवश्यकता नास्ति ।</p>
     <p xml:lang="sk">KAlgebra je aplikácia, ktorá môže nahradiť vašu grafickú kalkulačku. Má numerické, logické, symbolické a analytické funkcie, ktoré vám umožnia vypočítať matematické výrazy na konzole a graficky zakresliť výsledky v 3D alebo 3D. KAlgebra je založená na jazyku MathML; avšak nemusíte poznať tento jazyk na používanie tohto programu.</p>
     <p xml:lang="sl">KAlgebra je program, ki lahko zamenja vaše grafično računalo. Ima zmožnosti za obdelavo številk, logike, simbolov in omogoča izračun matematičnih izrazov v konzoli ter njihov izris v 2D ali 3D. KAlgebra temelji na Matematičnem označevalnem jeziku (MathML), vendar ga za uporabo KAlgebre ni potrebno poznati.</p>
+    <p xml:lang="sr">KAlgebra је програм који може да замени ваш графички калкулатор. Има нумеричке, логичке, симболичке и аналитичке могућности, којима можете рачунати математичке изразе у конзоли и графички приказивати резултате у 2Д или 3Д. KAlgebra је заснован на језику за означавање математике (MathML), али за његово коришћење није потребно познавати MathML.</p>
+    <p xml:lang="sr-Latn">KAlgebra je program koji može da zameni vaš grafički kalkulator. Ima numeričke, logičke, simboličke i analitičke mogućnosti, kojima možete računati matematičke izraze u konzoli i grafički prikazivati rezultate u 2D ili 3D. KAlgebra je zasnovan na jeziku za označavanje matematike (MathML), ali za njegovo korišćenje nije potrebno poznavati MathML.</p>
+    <p xml:lang="sr-ijekavian">KAlgebra је програм који може да замијени ваш графички калкулатор. Има нумеричке, логичке, симболичке и аналитичке могућности, којима можете рачунати математичке изразе у конзоли и графички приказивати резултате у 2Д или 3Д. KAlgebra је заснован на језику за означавање математике (MathML), али за његово коришћење није потребно познавати MathML.</p>
+    <p xml:lang="sr-ijekavianlatin">KAlgebra je program koji može da zamijeni vaš grafički kalkulator. Ima numeričke, logičke, simboličke i analitičke mogućnosti, kojima možete računati matematičke izraze u konzoli i grafički prikazivati rezultate u 2D ili 3D. KAlgebra je zasnovan na jeziku za označavanje matematike (MathML), ali za njegovo korišćenje nije potrebno poznavati MathML.</p>
     <p xml:lang="sv">Kalgebra; är ett program som kan ersätta en grafisk miniräknare. Det har numeriska, logiska, symboliska och analytiska funktioner som gör det möjligt att beräkna matematiska uttryck i terminalen och rita upp resultatet grafiskt i två eller tre dimensioner. Kalgebra är grundat på det matematiska taggspråket (MathML), men man behöver dock inte känna till MathML för att använda Kalgebra.</p>
     <p xml:lang="tr">K Cebir, grafik hesap makinenizin yerine geçebilecek bir uygulamadır. Sayısal, mantıksal, sembolik ve analiz özellikleriyle, uçbirim üzerinden matematiksel ifadeleri hesaplayabilir ve sonuçları 2B veya 3B olarak olarak grafik olarak çizdirebilirsiniz. K Cebir, Matematiksel İşaret Dili (MathML) üzerine yapılmıştır; ancak K Cebir kullanmak için MathML bilmek zorunda değilsiniz.</p>
     <p xml:lang="uk">KAlgebra; — програма, яка може замінити вам калькулятор з можливістю побудови графіків У програмі передбачено числові, логічні, символічні та аналітичні можливості, за допомогою яких ви зможете виконувати обчислення за формулами у консолі або будувати результати у форматі плоских кривих або просторових графіків. KAlgebra засновано на мові математичної розмітки (Mathematical Markup Language і MathML). Втім, для користування KAlgebra знати MathML не потрібно.</p>
@@ -177,6 +189,10 @@
       <caption xml:lang="sa">KAlgebra मध्ये 2D प्लॉट</caption>
       <caption xml:lang="sk">2D graf v KAlgebre</caption>
       <caption xml:lang="sl">2D risanje v KAlgebra</caption>
+      <caption xml:lang="sr">2Д графикон у програму KAlgebra</caption>
+      <caption xml:lang="sr-Latn">2D grafikon u programu KAlgebra</caption>
+      <caption xml:lang="sr-ijekavian">2Д графикон у програму KAlgebra</caption>
+      <caption xml:lang="sr-ijekavianlatin">2D grafikon u programu KAlgebra</caption>
       <caption xml:lang="sv">Tvådimensionellt diagram i Kalgebra</caption>
       <caption xml:lang="tr">K Cebir’de 2B çizim</caption>
       <caption xml:lang="uk">Графік у KAlgebra</caption>
