@@ -38,6 +38,10 @@
   <name xml:lang="sa">KAlgebra Mobile</name>
   <name xml:lang="sk">KAlgebra Mobile</name>
   <name xml:lang="sl">KAlgebra Mobile</name>
+  <name xml:lang="sr">KAlgebra Mobile</name>
+  <name xml:lang="sr-Latn">KAlgebra Mobile</name>
+  <name xml:lang="sr-ijekavian">KAlgebra Mobile</name>
+  <name xml:lang="sr-ijekavianlatin">KAlgebra Mobile</name>
   <name xml:lang="sv">Mobil Kalgebra</name>
   <name xml:lang="tr">K Cebir Cep</name>
   <name xml:lang="ug">كۆچمە ئۈسكۈنىلەر ئۈچۈن KAlgebra</name>
@@ -78,6 +82,10 @@
   <summary xml:lang="sa">आलेख गणक</summary>
   <summary xml:lang="sk">Grafická kalkulačka</summary>
   <summary xml:lang="sl">Kalkulator grafov</summary>
+  <summary xml:lang="sr">Графички калкулатор</summary>
+  <summary xml:lang="sr-Latn">Grafički kalkulator</summary>
+  <summary xml:lang="sr-ijekavian">Графички калкулатор</summary>
+  <summary xml:lang="sr-ijekavianlatin">Grafički kalkulator</summary>
   <summary xml:lang="sv">Grafräknare</summary>
   <summary xml:lang="tr">Grafik Hesap Makinesi</summary>
   <summary xml:lang="ug">گىرافىكىلىق ھېسابلىغۇچ</summary>
@@ -118,6 +126,10 @@
     <p xml:lang="sa">KAlgebra इति एकः अनुप्रयोगः यः भवतः graphing calculator इत्यस्य स्थाने स्थापयितुं शक्नोति । अस्मिन् संख्यात्मकं, तार्किकं, प्रतीकात्मकं, विश्लेषणं च विशेषताः सन्ति ये भवन्तं कन्सोल् इत्यत्र गणितीयव्यञ्जनानां गणनां कर्तुं शक्नुवन्ति तथा च परिणामान् 2D अथवा 3D इत्यत्र चित्रात्मकरूपेण प्लॉट् कर्तुं शक्नुवन्ति ।</p>
     <p xml:lang="sk">KAlgebra je aplikácia, ktorá vie nahradiť vašu grafickú kalkulačku. Má numerické, logické, symbolické a analytické funkcie, ktoré vám umožnia vypočítať matematické výrazy na konzole a graficky znázorniť výsledky v 2D alebo 3D.</p>
     <p xml:lang="sl">KAlgebra je aplikacija, ki lahko nadomesti vaš grafični kalkulator. Ima numerične, logične, simbolične in analizne funkcije, ki omogočajo izračunavanje matematičnih izrazov na konzoli in rezultate narišejo v 2D ali 3D grafu.</p>
+    <p xml:lang="sr">KAlgebra је програм који може да замени ваш графички калкулатор. Има нумеричке, логичке, симболичке и аналитичке могућности, којима можете рачунати математичке изразе у конзоли и графички приказивати резултате у 2Д или 3Д.</p>
+    <p xml:lang="sr-Latn">KAlgebra je program koji može da zameni vaš grafički kalkulator. Ima numeričke, logičke, simboličke i analitičke mogućnosti, kojima možete računati matematičke izraze u konzoli i grafički prikazivati rezultate u 2D ili 3D.</p>
+    <p xml:lang="sr-ijekavian">KAlgebra је програм који може да замијени ваш графички калкулатор. Има нумеричке, логичке, симболичке и аналитичке могућности, којима можете рачунати математичке изразе у конзоли и графички приказивати резултате у 2Д или 3Д.</p>
+    <p xml:lang="sr-ijekavianlatin">KAlgebra je program koji može da zamijeni vaš grafički kalkulator. Ima numeričke, logičke, simboličke i analitičke mogućnosti, kojima možete računati matematičke izraze u konzoli i grafički prikazivati rezultate u 2D ili 3D.</p>
     <p xml:lang="sv">Kalgebra är en applikation som kan ersätta en grafräknare. Den har numeriska, logiska, symboliska och analytiska funktioner som låter dig beräkna matematiska uttryck i terminalen och rita upp resultaten grafiskt med två eller tre dimensioner.</p>
     <p xml:lang="tr">K Cebir, grafik hesap makinenizin yerine geçebilecek bir uygulamadır. Sayısal, mantıksal, sembolik ve analiz özellikleriyle, uçbirim üzerinden matematiksel ifadeleri hesaplayabilir ve sonuçları 2B veya 3B olarak olarak grafik olarak çizdirebilirsiniz.</p>
     <p xml:lang="uk">KAlgebra — програма, яка може замінити вам графічний калькулятор. У ній ви знайдете можливості з числового, логічного, символічного аналізу, які нададуть вам змогу обчислювати математичні вирази у консолі і графічно будувати результати на площині або у просторі.</p>
