@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2026-11-16 19:15+0300\n"
+"PO-Revision-Date: 2026-12-30 00:26+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: consolehtml.cpp:167
 #, kde-format
@@ -84,12 +84,12 @@ msgstr "Ön İzleme"
 #: functionedit.cpp:103
 #, kde-format
 msgid "From:"
-msgstr "Nereden:"
+msgstr "Başlangıç:"
 
 #: functionedit.cpp:105
 #, kde-format
 msgid "To:"
-msgstr "Nereye:"
+msgstr "Bitiş:"
 
 #: functionedit.cpp:108
 #, kde-format
@@ -140,12 +140,12 @@ msgstr "Değişkenler"
 #: kalgebra.cpp:182
 #, kde-format
 msgid "&Calculator"
-msgstr "&Hesaplayıcı"
+msgstr "&Hesap Makinesi"
 
 #: kalgebra.cpp:194
 #, kde-format
 msgid "C&alculator"
-msgstr "Hes&aplayıcı"
+msgstr "&Hesap Makinesi"
 
 #: kalgebra.cpp:196
 #, kde-format
@@ -168,7 +168,7 @@ msgstr "Betiği &Kaydet"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "&Export Log..."
-msgstr "&Sistem Günlüğünü Dışa Aktar…"
+msgstr "&Günlüğü Dışa Aktar…"
 
 #: kalgebra.cpp:211
 #, kde-format
@@ -191,7 +191,7 @@ msgstr "Hesapla"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Evaluate"
-msgstr "Yorumla"
+msgstr "Değerlendir"
 
 #: kalgebra.cpp:235
 #, kde-format
